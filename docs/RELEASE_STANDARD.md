@@ -35,6 +35,7 @@ run `make release` again to retry the same version. Never move or overwrite a pu
 
 | Project | Plain `make release` | Optional explicit version |
 | --- | --- | --- |
+| Albumer | Next stable patch, e.g. `1.0.1` → `1.0.2` | `make release VERSION=1.1.0` |
 | FreeCell | `bumpversion` next stable patch | `make release VERSION=1.1.0` |
 | AgentDeck | `bumpversion` next stable patch | `make release VERSION=0.2.0` |
 | OnTop | Next stable patch, e.g. `1.3.2` → `1.3.3` | `make release VERSION=1.4.0` |

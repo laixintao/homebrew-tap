@@ -1,4 +1,15 @@
 {
+  "albumer": {
+    "repository": "laixintao/albumer",
+    "include_prereleases": false,
+    "assets": {
+      "universal": "Albumer-{version}-macos-universal.dmg"
+    },
+    "checksums": "SHA256SUMS",
+    "cask": {
+      "url": "https://github.com/laixintao/albumer/releases/download/v#{version}/Albumer-#{version}-macos-universal.dmg"
+    }
+  },
   "speaker-timer": {
     "repository": "laixintao/speaker-timer",
     "include_prereleases": false,
