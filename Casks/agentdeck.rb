@@ -1,9 +1,9 @@
 cask "agentdeck" do
   arch arm: "arm64", intel: "x86_64"
 
-  version "0.1.11"
-  sha256 arm:   "2346a99c5893eda88bd48ca19fd1b6c25c2d0e6143141c935a39656f4e5124b2",
-         intel: "1413bfd276e791c78ab42cb457c20d708540f6ae6b14ab74bdd68853575ad4b5"
+  version "0.1.13"
+  sha256 arm:   "9f5a83144e199dac7380a12a8204844670a530f1e49d892dbf3b9e3f45ed75f4",
+         intel: "4ca331ccdca876238a60c89797dc2183c62d67833a4e6bd6836eccf317bbd04f"
 
   url "https://github.com/laixintao/agentdeck/releases/download/v#{version}/AgentDeck-#{version}-macos-#{arch}.dmg"
   name "AgentDeck"
