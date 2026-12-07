@@ -1,6 +1,6 @@
 cask "albumer" do
-  version "1.0.5"
-  sha256 "a6a07d9295ccccf72c210c7f393e714402ed68ab16096725eaa645b8a5ee79ce"
+  version "1.0.6"
+  sha256 "182d192faa862974d4d6f567da2c06e3fd9205cfdcdb701fe5d12d3c7a3b289b"
 
   url "https://github.com/laixintao/albumer/releases/download/v#{version}/Albumer-#{version}-macos-universal.dmg"
   name "Albumer"
